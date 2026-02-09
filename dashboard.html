@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ticketing — Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+    <div class="app">
+        <!-- Sidebar -->
+        <aside class="sidebar" aria-label="Navigation principale">
+            <div class="sidebar-top">
+                <a class="brand" href="dashboard.html">Ticketing</a>
+                <p class="brand-sub">Gestion des tickets</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a class="nav-link active" href="dashboard.html">Tableau de bord</a>
+                <a class="nav-link" href="projects.html">Projets</a>
+                <a class="nav-link" href="tickets.html">Tickets</a>
+                <a class="nav-link" href="ticket-create.html">Créer un ticket</a>
+                <a class="nav-link" href="profile.html">Profil</a>
+                <a class="nav-link" href="settings.html">Paramètres</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a class="nav-link" href="auth.html">Déconnexion</a>
+            </div>
+        </aside>
+
+        <!-- Main -->
+        <div class="main">
+            <header class="topbar">
+                <div>
+                    <h1 class="page-title">Tableau de bord</h1>
+                    <p class="page-subtitle">Vue d’ensemble de l’activité</p>
+                </div>
+
+                <div class="user-chip" aria-label="Utilisateur connecté">
+                    <span class="user-avatar" aria-hidden="true">A</span>
+                    <div class="user-meta">
+                        <p class="user-name">Naby</p>
+                        <p class="user-role">Collaboratrice</p>
+                    </div>
+                </div>
+            </header>
+
+            <main class="content">
+                <!-- KPIs -->
+                <section class="kpi-grid" aria-label="Indicateurs clés">
+                    <article class="card kpi">
+                        <p class="kpi-label">Tickets ouverts</p>
+                        <p class="kpi-value">12</p>
+                        <p class="kpi-help">Nouveau / En cours</p>
+                    </article>
+
+                    <article class="card kpi">
+                        <p class="kpi-label">À valider (client)</p>
+                        <p class="kpi-value">3</p>
+                        <p class="kpi-help">Facturables</p>
+                    </article>
+
+                    <article class="card kpi">
+                        <p class="kpi-label">Heures incluses</p>
+                        <p class="kpi-value">50h</p>
+                        <p class="kpi-help">Tous contrats</p>
+                    </article>
+
+                    <article class="card kpi">
+                        <p class="kpi-label">Consommées / restantes</p>
+                        <p class="kpi-value">18h / 32h</p>
+                        <p class="kpi-help">Tous contrats (36% consommé)</p>
+                    </article>
+                </section>
+
+
+                <!-- Recent tickets -->
+                <section class="card" aria-label="Tickets récents">
+                    <div class="card-header">
+                        <h2 class="card-title">Tickets récents</h2>
+                        <a class="link" href="tickets.html">Voir tous</a>
+                    </div>
+
+                    <div class="table">
+                        <div class="table-row table-head">
+                            <div>Ticket</div>
+                            <div>Projet</div>
+                            <div>Statut</div>
+                            <div>Type</div>
+                            <div>Temps</div>
+                            <div></div>
+                        </div>
+
+                        <div class="table-row">
+                            <div>
+                                <p class="strong">#128 — Bug login</p>
+                                <p class="muted">Erreur 500 lors de la connexion</p>
+                            </div>
+                            <div>Intranet RH</div>
+                            <div><span class="badge badge-info">En cours</span></div>
+                            <div><span class="badge badge-ok">Inclus</span></div>
+                            <div>2h 30</div>
+                            <div><a class="btn btn-ghost" href="ticket-detail.html">Détail</a></div>
+                        </div>
+
+                        <div class="table-row">
+                            <div>
+                                <p class="strong">#129 — Ajout champ facture</p>
+                                <p class="muted">Champ “référence client”</p>
+                            </div>
+                            <div>ERP Client</div>
+                            <div><span class="badge badge-warn">À valider</span></div>
+                            <div><span class="badge badge-bill">Facturable</span></div>
+                            <div>4h 00</div>
+                            <div><a class="btn btn-ghost" href="ticket-detail.html">Détail</a></div>
+                        </div>
+
+                        <div class="table-row">
+                            <div>
+                                <p class="strong">#130 — Mise à jour landing</p>
+                                <p class="muted">Changement contenu & sections</p>
+                            </div>
+                            <div>Site vitrine</div>
+                            <div><span class="badge badge-done">Terminé</span></div>
+                            <div><span class="badge badge-ok">Inclus</span></div>
+                            <div>1h 15</div>
+                            <div><a class="btn btn-ghost" href="ticket-detail.html">Détail</a></div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>
