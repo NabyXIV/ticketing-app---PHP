@@ -12,11 +12,11 @@
     <header class="home-header">
         <nav class="home-nav">
             <div class="logo-ticket">
-                <img src="assets/img/logo.png" alt="">
+                <img src="assets/img/loo.jpg" alt="">
                 <h1 class="logo">Ticketing</h1>
             </div>
             
-            <a href="auth.html" class="btn btn-primary">Connexion</a>
+            <a href="auth.php" class="btn btn-primary">Connexion</a>
         </nav>
     </header>
 
@@ -25,7 +25,9 @@
         <div class="sectiongd">
         <div>
         <section class="image-ticket">
-            <img src="assets/img/index-ticketing.jpeg" alt="">
+            <div class="image-size">
+            <img src="assets/img/ticketing.jpg" alt="">
+            </div>
         </section>
         </div>
         
@@ -37,7 +39,7 @@
                 le temps passé et la facturation dans un seul outil.
             </p>
 
-            <a href="auth.html" class="btn btn-primary btn-lg">
+            <a href="auth.php" class="btn btn-primary btn-lg">
                 Accéder à l’espace sécurisé
             </a>
         </section>

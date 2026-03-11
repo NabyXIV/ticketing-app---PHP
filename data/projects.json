@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "title": "Intranet RH",
+    "slug": "intranet",
+    "client": "NovaCorp",
+    "status": "actif",
+    "hours_included": 50,
+    "hours_consumed": 18,
+    "team": [
+      "Amina",
+      "Rayan",
+      "Sofia"
+    ],
+    "description": "Plateforme intranet pour la gestion des ressources humaines",
+    "created_at": "2026-01-15"
+  },
+  {
+    "id": 2,
+    "title": "ERP Client",
+    "slug": "erp",
+    "client": "HelioStore",
+    "status": "actif",
+    "hours_included": 30,
+    "hours_consumed": 26,
+    "team": [
+      "Amina",
+      "Nora"
+    ],
+    "description": "Système de gestion d'entreprise pour la gestion commerciale",
+    "created_at": "2026-01-10"
+  },
+  {
+    "id": 3,
+    "title": "Site vitrine",
+    "slug": "vitrine",
+    "client": "Atelier Lumière",
+    "status": "actif",
+    "hours_included": 15,
+    "hours_consumed": 3,
+    "team": [
+      "Rayan",
+      "Sofia"
+    ],
+    "description": "Site web de présentation pour artisan créatif",
+    "created_at": "2026-02-01"
+  }
+]
